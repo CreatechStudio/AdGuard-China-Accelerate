@@ -17,7 +17,6 @@
 [/0006111xtz2.shop/]https://dns.alidns.com/dns-query
 [/0006266.com/]https://dns.alidns.com/dns-query
 [/00063.xin/]https://dns.alidns.com/dns-query
-[/000678.xin/]https://dns.alidns.com/dns-query
 [/000700.com/]https://dns.alidns.com/dns-query
 [/000714.xyz/]https://dns.alidns.com/dns-query
 [/000793.com/]https://dns.alidns.com/dns-query
@@ -166,7 +165,6 @@
 [/01jinhua.com/]https://dns.alidns.com/dns-query
 [/01jzw.com/]https://dns.alidns.com/dns-query
 [/01p6xc08451.xin/]https://dns.alidns.com/dns-query
-[/01pxzw0737.xin/]https://dns.alidns.com/dns-query
 [/01rv.com/]https://dns.alidns.com/dns-query
 [/01skjj.com/]https://dns.alidns.com/dns-query
 [/01studio.cc/]https://dns.alidns.com/dns-query
@@ -718,7 +716,6 @@
 [/0771.tv/]https://dns.alidns.com/dns-query
 [/07712008.com/]https://dns.alidns.com/dns-query
 [/07715555555.com/]https://dns.alidns.com/dns-query
-[/0771cts.com/]https://dns.alidns.com/dns-query
 [/0771cyts.com/]https://dns.alidns.com/dns-query
 [/0771rc.com/]https://dns.alidns.com/dns-query
 [/0772fang.com/]https://dns.alidns.com/dns-query
@@ -873,7 +870,6 @@
 [/0de41y26132.xin/]https://dns.alidns.com/dns-query
 [/0dian8.org/]https://dns.alidns.com/dns-query
 [/0dmhu412466.xin/]https://dns.alidns.com/dns-query
-[/0dou490764.xin/]https://dns.alidns.com/dns-query
 [/0dt83e18342.xin/]https://dns.alidns.com/dns-query
 [/0du.net/]https://dns.alidns.com/dns-query
 [/0du4br04412.xin/]https://dns.alidns.com/dns-query
@@ -3011,7 +3007,6 @@
 [/2handsmt.com/]https://dns.alidns.com/dns-query
 [/2haohr.com/]https://dns.alidns.com/dns-query
 [/2heng.xin/]https://dns.alidns.com/dns-query
-[/2hu.net/]https://dns.alidns.com/dns-query
 [/2hua.com/]https://dns.alidns.com/dns-query
 [/2i1i.com/]https://dns.alidns.com/dns-query
 [/2ibook.com/]https://dns.alidns.com/dns-query
@@ -3063,7 +3058,6 @@
 [/2tubaobao.xyz/]https://dns.alidns.com/dns-query
 [/2tx.com/]https://dns.alidns.com/dns-query
 [/2umj.com/]https://dns.alidns.com/dns-query
-[/2uroz.info/]https://dns.alidns.com/dns-query
 [/2v8d.com/]https://dns.alidns.com/dns-query
 [/2v9t3xf9z2.com/]https://dns.alidns.com/dns-query
 [/2w.com/]https://dns.alidns.com/dns-query
@@ -3857,7 +3851,6 @@
 [/39hd.com/]https://dns.alidns.com/dns-query
 [/39health.com/]https://dns.alidns.com/dns-query
 [/39jks.com/]https://dns.alidns.com/dns-query
-[/39jz.com/]https://dns.alidns.com/dns-query
 [/39kan.com/]https://dns.alidns.com/dns-query
 [/39meitu.com/]https://dns.alidns.com/dns-query
 [/39mob.com/]https://dns.alidns.com/dns-query
@@ -12734,7 +12727,6 @@
 [/baijincdn.com/]https://dns.alidns.com/dns-query
 [/baijingapp.com/]https://dns.alidns.com/dns-query
 [/baijob.com/]https://dns.alidns.com/dns-query
-[/baijunjz.com/]https://dns.alidns.com/dns-query
 [/baijunyao.com/]https://dns.alidns.com/dns-query
 [/baijus.net/]https://dns.alidns.com/dns-query
 [/baijuyi.com/]https://dns.alidns.com/dns-query
@@ -24833,7 +24825,6 @@
 [/cuggw.com/]https://dns.alidns.com/dns-query
 [/cugroup.com/]https://dns.alidns.com/dns-query
 [/cuhnj.com/]https://dns.alidns.com/dns-query
-[/cui1000.com/]https://dns.alidns.com/dns-query
 [/cuihuan.net/]https://dns.alidns.com/dns-query
 [/cuijiahua.com/]https://dns.alidns.com/dns-query
 [/cuilai.com/]https://dns.alidns.com/dns-query
@@ -25475,7 +25466,6 @@
 [/dadongwu.com/]https://dns.alidns.com/dns-query
 [/dadou.com/]https://dns.alidns.com/dns-query
 [/daduoduo.com/]https://dns.alidns.com/dns-query
-[/daduofa.com/]https://dns.alidns.com/dns-query
 [/dadushixiecheng.com/]https://dns.alidns.com/dns-query
 [/daerzhu.com/]https://dns.alidns.com/dns-query
 [/daeshin-china.com/]https://dns.alidns.com/dns-query
@@ -30648,7 +30638,6 @@
 [/enthalpy.space/]https://dns.alidns.com/dns-query
 [/entive.com/]https://dns.alidns.com/dns-query
 [/entstudy.com/]https://dns.alidns.com/dns-query
-[/enuomachinery.net/]https://dns.alidns.com/dns-query
 [/envi-ch.com/]https://dns.alidns.com/dns-query
 [/envisionagents.com/]https://dns.alidns.com/dns-query
 [/envisioncn.com/]https://dns.alidns.com/dns-query
@@ -31404,7 +31393,6 @@
 [/eyingchuang.com/]https://dns.alidns.com/dns-query
 [/eyingyubao.com/]https://dns.alidns.com/dns-query
 [/eyiwu.com/]https://dns.alidns.com/dns-query
-[/eyiyoxz.xyz/]https://dns.alidns.com/dns-query
 [/eyoodns.com/]https://dns.alidns.com/dns-query
 [/eyoogo.com/]https://dns.alidns.com/dns-query
 [/eyosc.com/]https://dns.alidns.com/dns-query
@@ -33111,7 +33099,6 @@
 [/fm960.net/]https://dns.alidns.com/dns-query
 [/fmbimg.com/]https://dns.alidns.com/dns-query
 [/fmcoprc.gov.mo/]https://dns.alidns.com/dns-query
-[/fmd360.com/]https://dns.alidns.com/dns-query
 [/fmetro.net/]https://dns.alidns.com/dns-query
 [/fmi33.com/]https://dns.alidns.com/dns-query
 [/fmjmm.com/]https://dns.alidns.com/dns-query
@@ -33467,7 +33454,6 @@
 [/freemancn.com/]https://dns.alidns.com/dns-query
 [/freemindworld.com/]https://dns.alidns.com/dns-query
 [/freemoban.com/]https://dns.alidns.com/dns-query
-[/freemudgame.com/]https://dns.alidns.com/dns-query
 [/freemypay.com/]https://dns.alidns.com/dns-query
 [/freeoa.net/]https://dns.alidns.com/dns-query
 [/freeovp.com/]https://dns.alidns.com/dns-query
@@ -35834,7 +35820,6 @@
 [/ghoffice.com/]https://dns.alidns.com/dns-query
 [/ghost-him.com/]https://dns.alidns.com/dns-query
 [/ghost11.com/]https://dns.alidns.com/dns-query
-[/ghost32.net/]https://dns.alidns.com/dns-query
 [/ghost64.com/]https://dns.alidns.com/dns-query
 [/ghostchu.com/]https://dns.alidns.com/dns-query
 [/ghostoact.com/]https://dns.alidns.com/dns-query
@@ -37084,7 +37069,6 @@
 [/groupjh.com/]https://dns.alidns.com/dns-query
 [/groupjx.com/]https://dns.alidns.com/dns-query
 [/grouplus.com/]https://dns.alidns.com/dns-query
-[/groupshenxi.com/]https://dns.alidns.com/dns-query
 [/growatt.com/]https://dns.alidns.com/dns-query
 [/growful.com/]https://dns.alidns.com/dns-query
 [/growingio.com/]https://dns.alidns.com/dns-query
@@ -40717,7 +40701,6 @@
 [/halobear.com/]https://dns.alidns.com/dns-query
 [/halomobi.com/]https://dns.alidns.com/dns-query
 [/halopepper.com/]https://dns.alidns.com/dns-query
-[/halsplastics.com/]https://dns.alidns.com/dns-query
 [/haluan2u.com/]https://dns.alidns.com/dns-query
 [/haluoha.com/]https://dns.alidns.com/dns-query
 [/haluolinks.com/]https://dns.alidns.com/dns-query
@@ -40957,7 +40940,6 @@
 [/hao251.com/]https://dns.alidns.com/dns-query
 [/hao268.com/]https://dns.alidns.com/dns-query
 [/hao315.com/]https://dns.alidns.com/dns-query
-[/hao353.com/]https://dns.alidns.com/dns-query
 [/hao360.com/]https://dns.alidns.com/dns-query
 [/hao3gp.com/]https://dns.alidns.com/dns-query
 [/hao5.net/]https://dns.alidns.com/dns-query
@@ -41144,7 +41126,6 @@
 [/haosf.net/]https://dns.alidns.com/dns-query
 [/haoshangqi.com/]https://dns.alidns.com/dns-query
 [/haoshanxi.com/]https://dns.alidns.com/dns-query
-[/haosheng168.com/]https://dns.alidns.com/dns-query
 [/haoshengmall.com/]https://dns.alidns.com/dns-query
 [/haoshengyin.org/]https://dns.alidns.com/dns-query
 [/haoshenqi.com/]https://dns.alidns.com/dns-query
@@ -42586,7 +42567,6 @@
 [/heythings-iot.com/]https://dns.alidns.com/dns-query
 [/heytime.com/]https://dns.alidns.com/dns-query
 [/heyuanxw.com/]https://dns.alidns.com/dns-query
-[/heyuedi.com/]https://dns.alidns.com/dns-query
 [/heyun100.com/]https://dns.alidns.com/dns-query
 [/heyunnet.com/]https://dns.alidns.com/dns-query
 [/heywhale.com/]https://dns.alidns.com/dns-query
@@ -44360,6 +44340,7 @@
 [/hotgamehl.com/]https://dns.alidns.com/dns-query
 [/hotgopark.com/]https://dns.alidns.com/dns-query
 [/hotiis.com/]https://dns.alidns.com/dns-query
+[/hotjk007.asia/]https://dns.alidns.com/dns-query
 [/hotkidclub.com/]https://dns.alidns.com/dns-query
 [/hotking.com/]https://dns.alidns.com/dns-query
 [/hotlcd.com/]https://dns.alidns.com/dns-query
@@ -51817,7 +51798,6 @@
 [/jitaba.net/]https://dns.alidns.com/dns-query
 [/jitabang.com/]https://dns.alidns.com/dns-query
 [/jitadaren.com/]https://dns.alidns.com/dns-query
-[/jitadog.com/]https://dns.alidns.com/dns-query
 [/jitailian.com/]https://dns.alidns.com/dns-query
 [/jitaivalve.com/]https://dns.alidns.com/dns-query
 [/jitangcn.com/]https://dns.alidns.com/dns-query
@@ -54744,7 +54724,6 @@
 [/kanyouxi.com/]https://dns.alidns.com/dns-query
 [/kanyouxi.tv/]https://dns.alidns.com/dns-query
 [/kanyun.com/]https://dns.alidns.com/dns-query
-[/kanzhekou.com/]https://dns.alidns.com/dns-query
 [/kanzhun.com/]https://dns.alidns.com/dns-query
 [/kanzuixian.com/]https://dns.alidns.com/dns-query
 [/kao100.com/]https://dns.alidns.com/dns-query
@@ -57286,7 +57265,6 @@
 [/lcdfans.com/]https://dns.alidns.com/dns-query
 [/lcdhome.net/]https://dns.alidns.com/dns-query
 [/lcdtz.com/]https://dns.alidns.com/dns-query
-[/lcdushi.com/]https://dns.alidns.com/dns-query
 [/lcdwiki.com/]https://dns.alidns.com/dns-query
 [/lcdzsww.com/]https://dns.alidns.com/dns-query
 [/lcenn.com/]https://dns.alidns.com/dns-query
@@ -57300,7 +57278,6 @@
 [/lcgjcj.com/]https://dns.alidns.com/dns-query
 [/lcgod.com/]https://dns.alidns.com/dns-query
 [/lchdf.work/]https://dns.alidns.com/dns-query
-[/lchfunv.xyz/]https://dns.alidns.com/dns-query
 [/lchot.com/]https://dns.alidns.com/dns-query
 [/lchzzs.com/]https://dns.alidns.com/dns-query
 [/lciuyou.com/]https://dns.alidns.com/dns-query
@@ -59810,7 +59787,6 @@
 [/lslgzn.com/]https://dns.alidns.com/dns-query
 [/lsmaps.com/]https://dns.alidns.com/dns-query
 [/lsmtjy.com/]https://dns.alidns.com/dns-query
-[/lsmzt.cc/]https://dns.alidns.com/dns-query
 [/lsnm.com/]https://dns.alidns.com/dns-query
 [/lsoos.com/]https://dns.alidns.com/dns-query
 [/lsplayer.com/]https://dns.alidns.com/dns-query
@@ -59907,7 +59883,6 @@
 [/lttconn.com/]https://dns.alidns.com/dns-query
 [/lttmgc.com/]https://dns.alidns.com/dns-query
 [/lttvip.com/]https://dns.alidns.com/dns-query
-[/ltwkw.com/]https://dns.alidns.com/dns-query
 [/ltwy.com/]https://dns.alidns.com/dns-query
 [/ltxbbs.com/]https://dns.alidns.com/dns-query
 [/ltxhglass.com/]https://dns.alidns.com/dns-query
@@ -60248,7 +60223,6 @@
 [/lvkcn.com/]https://dns.alidns.com/dns-query
 [/lvke.wiki/]https://dns.alidns.com/dns-query
 [/lvkhouse.com/]https://dns.alidns.com/dns-query
-[/lvkun.site/]https://dns.alidns.com/dns-query
 [/lvluowang.com/]https://dns.alidns.com/dns-query
 [/lvlvlvyou.com/]https://dns.alidns.com/dns-query
 [/lvmae.com/]https://dns.alidns.com/dns-query
@@ -60383,6 +60357,7 @@
 [/lxny.vip/]https://dns.alidns.com/dns-query
 [/lxq7t234u.shop/]https://dns.alidns.com/dns-query
 [/lxqrmyy.com/]https://dns.alidns.com/dns-query
+[/lxqskj.com/]https://dns.alidns.com/dns-query
 [/lxrcsc.com/]https://dns.alidns.com/dns-query
 [/lxsales.com/]https://dns.alidns.com/dns-query
 [/lxsec.com/]https://dns.alidns.com/dns-query
@@ -64372,7 +64347,6 @@
 [/mycaidan.com/]https://dns.alidns.com/dns-query
 [/mycaigou.com/]https://dns.alidns.com/dns-query
 [/mycaijing.com/]https://dns.alidns.com/dns-query
-[/mycall.click/]https://dns.alidns.com/dns-query
 [/mycar58.com/]https://dns.alidns.com/dns-query
 [/mycaraok.com/]https://dns.alidns.com/dns-query
 [/mycarbar.com/]https://dns.alidns.com/dns-query
@@ -64753,7 +64727,6 @@
 [/naaln.com/]https://dns.alidns.com/dns-query
 [/nabel.cc/]https://dns.alidns.com/dns-query
 [/nabluemedia.com/]https://dns.alidns.com/dns-query
-[/naboyi.com/]https://dns.alidns.com/dns-query
 [/nabucuo.com/]https://dns.alidns.com/dns-query
 [/nac88.com/]https://dns.alidns.com/dns-query
 [/nachuan.com/]https://dns.alidns.com/dns-query
@@ -65110,7 +65083,6 @@
 [/nbmzyy.com/]https://dns.alidns.com/dns-query
 [/nbnnn.xyz/]https://dns.alidns.com/dns-query
 [/nbocc.com/]https://dns.alidns.com/dns-query
-[/nbocqdm.xyz/]https://dns.alidns.com/dns-query
 [/nbosco.com/]https://dns.alidns.com/dns-query
 [/nbpathcent.org/]https://dns.alidns.com/dns-query
 [/nbpmia.com/]https://dns.alidns.com/dns-query
@@ -65436,7 +65408,6 @@
 [/neusoft.com/]https://dns.alidns.com/dns-query
 [/neusoftmedical.com/]https://dns.alidns.com/dns-query
 [/neutrontek.com/]https://dns.alidns.com/dns-query
-[/neux.studio/]https://dns.alidns.com/dns-query
 [/nevem.com/]https://dns.alidns.com/dns-query
 [/new-elegance.com/]https://dns.alidns.com/dns-query
 [/new-mobi.com/]https://dns.alidns.com/dns-query
@@ -67763,7 +67734,6 @@
 [/oldmantvg.net/]https://dns.alidns.com/dns-query
 [/oldpan.me/]https://dns.alidns.com/dns-query
 [/ole-vod.com/]https://dns.alidns.com/dns-query
-[/olecn.com/]https://dns.alidns.com/dns-query
 [/oleoad.com/]https://dns.alidns.com/dns-query
 [/oli-wolong.com/]https://dns.alidns.com/dns-query
 [/oliannews.com/]https://dns.alidns.com/dns-query
@@ -70084,7 +70054,6 @@
 [/posyn.com/]https://dns.alidns.com/dns-query
 [/poszjia.com/]https://dns.alidns.com/dns-query
 [/potalapalace.com/]https://dns.alidns.com/dns-query
-[/potassiumnitrate-zx.com/]https://dns.alidns.com/dns-query
 [/potensic.com/]https://dns.alidns.com/dns-query
 [/potevio.com/]https://dns.alidns.com/dns-query
 [/potianji.net/]https://dns.alidns.com/dns-query
@@ -72093,7 +72062,6 @@
 [/qkhg.com/]https://dns.alidns.com/dns-query
 [/qking.ink/]https://dns.alidns.com/dns-query
 [/qkisp.com/]https://dns.alidns.com/dns-query
-[/qkixeld.xyz/]https://dns.alidns.com/dns-query
 [/qkkj88.com/]https://dns.alidns.com/dns-query
 [/qkkjd.com/]https://dns.alidns.com/dns-query
 [/qkl234.com/]https://dns.alidns.com/dns-query
@@ -72654,7 +72622,6 @@
 [/qudayun.com/]https://dns.alidns.com/dns-query
 [/qudingshui.com/]https://dns.alidns.com/dns-query
 [/qudong.com/]https://dns.alidns.com/dns-query
-[/qudong51.net/]https://dns.alidns.com/dns-query
 [/qudong9.com/]https://dns.alidns.com/dns-query
 [/qudou100.com/]https://dns.alidns.com/dns-query
 [/qudushu.com/]https://dns.alidns.com/dns-query
@@ -77539,6 +77506,7 @@
 [/shclkj.com/]https://dns.alidns.com/dns-query
 [/shcmer.com/]https://dns.alidns.com/dns-query
 [/shcmhr.com/]https://dns.alidns.com/dns-query
+[/shcmnet.com/]https://dns.alidns.com/dns-query
 [/shcngz.com/]https://dns.alidns.com/dns-query
 [/shcsinfo.com/]https://dns.alidns.com/dns-query
 [/shcstheatre.com/]https://dns.alidns.com/dns-query
@@ -78925,7 +78893,6 @@
 [/shuqistat.com/]https://dns.alidns.com/dns-query
 [/shuquge.com/]https://dns.alidns.com/dns-query
 [/shuquge.la/]https://dns.alidns.com/dns-query
-[/shuquta.com/]https://dns.alidns.com/dns-query
 [/shuquxs.com/]https://dns.alidns.com/dns-query
 [/shuquzw.la/]https://dns.alidns.com/dns-query
 [/shuqw.com/]https://dns.alidns.com/dns-query
@@ -81355,6 +81322,7 @@
 [/staticmeow.com/]https://dns.alidns.com/dns-query
 [/statics.cc/]https://dns.alidns.com/dns-query
 [/staticsdd.com/]https://dns.alidns.com/dns-query
+[/staticsim.com/]https://dns.alidns.com/dns-query
 [/staticsoe.com/]https://dns.alidns.com/dns-query
 [/staticsoem.com/]https://dns.alidns.com/dns-query
 [/staticswin.com/]https://dns.alidns.com/dns-query
@@ -85844,7 +85812,6 @@
 [/tjculture.com/]https://dns.alidns.com/dns-query
 [/tjcyts.com/]https://dns.alidns.com/dns-query
 [/tjczjxsb.com/]https://dns.alidns.com/dns-query
-[/tjdeviser.com/]https://dns.alidns.com/dns-query
 [/tjdewy.com/]https://dns.alidns.com/dns-query
 [/tjdyf.com/]https://dns.alidns.com/dns-query
 [/tjeco-city.com/]https://dns.alidns.com/dns-query
@@ -88268,6 +88235,7 @@
 [/ukvisacenterd.com/]https://dns.alidns.com/dns-query
 [/ulab360.com/]https://dns.alidns.com/dns-query
 [/ulamps.com/]https://dns.alidns.com/dns-query
+[/ulanzistudio.com/]https://dns.alidns.com/dns-query
 [/ulanzou.com/]https://dns.alidns.com/dns-query
 [/ulapia.com/]https://dns.alidns.com/dns-query
 [/ule.com/]https://dns.alidns.com/dns-query
@@ -91732,7 +91700,6 @@
 [/wfswjt.com/]https://dns.alidns.com/dns-query
 [/wfsydzxyy.com/]https://dns.alidns.com/dns-query
 [/wfsyzx.net/]https://dns.alidns.com/dns-query
-[/wftihvn.xyz/]https://dns.alidns.com/dns-query
 [/wfuyu.com/]https://dns.alidns.com/dns-query
 [/wfwzg.xyz/]https://dns.alidns.com/dns-query
 [/wfy.pub/]https://dns.alidns.com/dns-query
@@ -93108,6 +93075,7 @@
 [/wp-china-yes.net/]https://dns.alidns.com/dns-query
 [/wp-hz.com/]https://dns.alidns.com/dns-query
 [/wpan123.com/]https://dns.alidns.com/dns-query
+[/wpassets-gamma.com/]https://dns.alidns.com/dns-query
 [/wpbattery.com/]https://dns.alidns.com/dns-query
 [/wpcsh.com/]https://dns.alidns.com/dns-query
 [/wpdaxue.com/]https://dns.alidns.com/dns-query
@@ -95842,7 +95810,6 @@
 [/xinfenlei.com/]https://dns.alidns.com/dns-query
 [/xinfinite.net/]https://dns.alidns.com/dns-query
 [/xinfox.net/]https://dns.alidns.com/dns-query
-[/xinfree.com/]https://dns.alidns.com/dns-query
 [/xinfuhk.com/]https://dns.alidns.com/dns-query
 [/xinfushe.com/]https://dns.alidns.com/dns-query
 [/xinfuyouxi.com/]https://dns.alidns.com/dns-query
@@ -101631,7 +101598,6 @@
 [/ysepay.com/]https://dns.alidns.com/dns-query
 [/ysext.com/]https://dns.alidns.com/dns-query
 [/ysfog.com/]https://dns.alidns.com/dns-query
-[/ysgang.com/]https://dns.alidns.com/dns-query
 [/ysgfood.com/]https://dns.alidns.com/dns-query
 [/ysghh.com/]https://dns.alidns.com/dns-query
 [/ysgtg.com/]https://dns.alidns.com/dns-query
@@ -102681,7 +102647,6 @@
 [/yuzhenhai.com/]https://dns.alidns.com/dns-query
 [/yuzhiguo.com/]https://dns.alidns.com/dns-query
 [/yuzhike.com/]https://dns.alidns.com/dns-query
-[/yuzhong.biz/]https://dns.alidns.com/dns-query
 [/yuzhong.net/]https://dns.alidns.com/dns-query
 [/yuzhongxxw.com/]https://dns.alidns.com/dns-query
 [/yuzhoua.com/]https://dns.alidns.com/dns-query
@@ -105244,7 +105209,6 @@
 [/zhouxuanyu.com/]https://dns.alidns.com/dns-query
 [/zhouyi.biz/]https://dns.alidns.com/dns-query
 [/zhouyi.cc/]https://dns.alidns.com/dns-query
-[/zhouyi114.com/]https://dns.alidns.com/dns-query
 [/zhouyiapi.com/]https://dns.alidns.com/dns-query
 [/zhouyiy.com/]https://dns.alidns.com/dns-query
 [/zhouyou360.com/]https://dns.alidns.com/dns-query
@@ -105345,7 +105309,6 @@
 [/zhuchuang.club/]https://dns.alidns.com/dns-query
 [/zhudai.com/]https://dns.alidns.com/dns-query
 [/zhudianquan.com/]https://dns.alidns.com/dns-query
-[/zhufaner.com/]https://dns.alidns.com/dns-query
 [/zhufangdianping.com/]https://dns.alidns.com/dns-query
 [/zhuge.com/]https://dns.alidns.com/dns-query
 [/zhuge888.com/]https://dns.alidns.com/dns-query
@@ -106941,7 +106904,6 @@
 [/zs-nj.com/]https://dns.alidns.com/dns-query
 [/zs-rh.com/]https://dns.alidns.com/dns-query
 [/zs-united.com/]https://dns.alidns.com/dns-query
-[/zs6y.com/]https://dns.alidns.com/dns-query
 [/zs8q.com/]https://dns.alidns.com/dns-query
 [/zs9.com/]https://dns.alidns.com/dns-query
 [/zs91.com/]https://dns.alidns.com/dns-query
